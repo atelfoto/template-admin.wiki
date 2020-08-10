@@ -22,3 +22,13 @@ or add this
 ```
 bin/cake plugin load Admin
 ```
+## Enable theme
+```php
+<?php
+// src/Controller/AppController.php`
+
+public function beforeRender(Event $event)`
+{
+    $this->viewBuilder()->theme('Admin');
+}
+```
