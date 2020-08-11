@@ -29,6 +29,6 @@ bin/cake plugin load Admin
 
 public function beforeRender(Event $event)
 {
-    $this->viewBuilder()->theme('Admin');
+    $this->viewBuilder()->setTheme('Admin');
 }
 ```
